@@ -20,3 +20,4 @@ class FuncionarioPJ(FuncionarioAbstrato):
  
 for f in [FuncionarioCLT("João", "001", 3000), FuncionarioPJ("Bia", "002", 3000)]:
     print(f"{f.nome}: R$ {f.calcular_salario():.2f}")
+    
