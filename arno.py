@@ -24,3 +24,4 @@ print("Nova idade:", p.get_idade())
 # Testa se a idade negativa é bloqueada pelo encapsulamento
 p.set_idade(-10)
 print("Idade continua:", p.get_idade())
+
